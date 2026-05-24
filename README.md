@@ -3,11 +3,13 @@
 A modern, dark-themed Next.js frontend for the DevPulse issue tracking platform. Built to communicate with the DevPulse REST API for managing bugs and feature requests across software teams.
 
 ---
+<img width="1156" height="848" alt="image" src="https://github.com/user-attachments/assets/4ebd10bd-6175-4d73-afd4-dc5eafdac49c" />
+
 
 ## Live Frontend URL
 
 ```
-https://assignment-2-sable-chi.vercel.app
+https://dev-pulse-front-end.vercel.app/issues
 ```
 
 ---
@@ -30,6 +32,7 @@ https://assignment-2-sable-chi.vercel.app
 | Google Fonts (Syne, Outfit, JetBrains Mono) | Typography |
 
 ---
+<img width="1237" height="809" alt="image" src="https://github.com/user-attachments/assets/5a0be3f8-3424-4226-8cd8-5a2e92cf8cc8" />
 
 ## Features
 
@@ -42,6 +45,7 @@ https://assignment-2-sable-chi.vercel.app
 - **Responsive** — Works across mobile, tablet, and desktop
 
 ---
+<img width="1182" height="852" alt="image" src="https://github.com/user-attachments/assets/57dda0f3-55c1-4c4a-aaff-4d31e7d2e912" />
 
 ## Project Structure
 
